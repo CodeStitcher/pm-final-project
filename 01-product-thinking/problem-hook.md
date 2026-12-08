@@ -8,9 +8,6 @@
 > We must solve [business risk] by addressing [user pain]…
 > For **[who]**, we will **[value]** because **[urgent why]**.
 
-[problem-hook.md](https://github.com/user-attachments/files/36002267/problem-hook.md)
-# Problem Hook & Value Proposition (Module 1)
-
 # Problem Hook & Value Proposition (Module 1)
 
 ## Responses
