@@ -8,8 +8,6 @@
 > We must solve [business risk] by addressing [user pain]…
 > For **[who]**, we will **[value]** because **[urgent why]**.
 
-# Problem Hook & Value Proposition (Module 1)
-
 ## Responses
 - **Chosen path, which scenario are you committing to? (StreamLine or RouteLogic, or your own):** The Streamline Spotlight Scenario.
 - **Strategic crisis, based on the brief, if the company does nothing for 12 months, what happens to its market position?:** If StreamLine does nothing for 12 months, its large library may remain a strength, but it will matter less as engagement stays flat and churn rises due to customer content discovery frustration. Curated competitors could become the more trusted destinations for discovery, putting StreamLine’s high-value viewers and market authority at risk.
