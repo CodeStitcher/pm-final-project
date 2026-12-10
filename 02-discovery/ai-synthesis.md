@@ -4,8 +4,6 @@
 > Do the lab in the **Module 2 · Lab 1 Guide** (linked from the Module 2 deck), then click **Copy as Markdown** and paste over this file, or click **Download .md** and upload the file here. Commit it either way.
 > It is supporting work for your `competitive-and-journey.md`, which builds on it.
 
-# AI Synthesis, Product Health & Insights Summary (Module 2)
-
 ## Responses
 - **Moment of misery / red flag #1 (e.g., “user gave up after 3 tries”):** UXR-01 · Priya, 34, heavy viewer (14 yrs)
 "I open the app, scroll for like twenty minutes, and close it without watching anything. There's 15,000 titles but nothing I actually want. I ended up going back to a DVD."
