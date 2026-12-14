@@ -6,28 +6,28 @@
 > Based on [qual + quant evidence], I believe that [solving X] for [persona] will result in [outcome], as measured by a [X%] change in [success metric]. I will protect [guardrail metric] and make a go/no-go decision after [decision window].
 
 ## Pre-work · Hypothesis check
-- **Role: who you are solving for (from Module 2):** _(not filled in)_
-- **Goal: what this user is ultimately trying to achieve:** _(not filled in)_
-- **Friction / moment of misery: the specific pain blocking their goal:** _(not filled in)_
-- **Current workaround: the external tool or manual process they rely on (Module 2):** _(not filled in)_
-- **Problem hook: your one-sentence framing of the business crisis (Module 1):** _(not filled in)_
-- **Value proposition: the outcome your initiative promised to deliver (Module 1):** _(not filled in)_
+- **Role , who you are solving for (from M2):** A former subscriber who wants thoughtful recommendations and has moved to a service that offers hand-picked films.
+- **Goal , what this user is ultimately trying to achieve:** Find a small number of worthwhile films without sorting through a massive catalog.
+- **Friction / moment of misery , the specific pain blocking their goal:** StreamLine’s growing catalog felt like a “warehouse” that made his evenings worse, while a competitor’s two weekly picks gave him films he wanted to watch.
+- **Current workaround , the external tool or manual process they rely on (M2):** The user leaves Streamline entirely and relies on an outside competitor to provide film pick recommendations to them weekly. The user then watches those films elsewhere, not on Streamline.
+- **Problem Hook , your one-sentence framing of the business crisis (M1):** As viewers turn elsewhere to find films worth their time, StreamLine risks losing loyal subscribers and its standing as a trusted primary destination, becoming a secondary service valued only for its massive catalog.
+- **Value Proposition , the outcome your initiative promised to deliver (M1):** StreamLine Spotlight gives cinema-minded viewers a trusted, human-curated place to discover films they might otherwise miss, making it easier to choose something meaningful and giving high-value subscribers a reason to stay. Launching a focused experience now lets StreamLine test whether better discovery can improve engagement and retention while it still benefits from the scale of its existing library.
 
 ## Read your data snapshots
-- **Funnel data: does it confirm your Module 2 friction point?:** _(not filled in)_
-- **Retention patterns: do they match the workaround your persona used?:** _(not filled in)_
-- **LTV gap and content mix: do they confirm the moment of misery your persona described?:** _(not filled in)_
-- **Tool adoption: does low adoption confirm your persona is burdened by tools they do not use?:** _(not filled in)_
-- **Workflow data: does it match the manual process you documented in Module 2?:** _(not filled in)_
-- **CSAT heatmap: which cell maps most directly to your persona's friction?:** _(not filled in)_
+- **Does the funnel data confirm your M2 friction point, or does it tell a different story? Note where the numbers align with the qualitative pain you found and where they diverge.:** The data funnel confirms the primary friction point. There are still plenty of user although numbers have dropped significantly from 6 months ago. With even fewer members retention still apears to be dropping.  It shows that fewer people are even attempting to search and then even fewer are playing the content they see.  At the moment the new Spotlight feature, based on this data set does not appear to be helping the retention rate as only 18% of the total customer base is using it.
+- **Do the retention patterns align with the workaround your M2 persona used to find content? Note what the Mo. 0→1 drop suggests about the onboarding experience your persona described as frustrating.:** The data suggests Spotlight may be improving retention and the user experience. However, the earlier cohorts’ steep declines indicate that adoption or usability may still be limited—or that the catalog itself remains a deeper issue.
+- **Does the LTV gap and the content mix (61% trending for Wanderers) confirm the moment of misery your persona described? Note which segment your persona is in and whether the data confirms their pain.:** Yes, the data confirms that with an improved curation feature present, negative churn is lowered (indicated by point increases). A higher level of viewership is retained. Our persona is a former subscriber who left because they were unable to locate curated and meaningful content within a  timely manner.
+- **Does the low adoption confirm your persona is burdened by tools they don’t use? Note whether the low scheduling adoption (42%) for coordinators matches your M2 moment of misery.:** _(not filled in)_
+- **Does the workflow data match the manual process or hack you documented in M2? Note whether the specific drop-offs or time gaps explain why your persona avoids the digital tool.:** _(not filled in)_
+- **Look at the CSAT heatmap. Which specific cell most directly maps to your persona’s friction? Note how the NPS trend justifies the urgency of your M1 Problem Hook.:** _(not filled in)_
 
 ## Step 3 · Craft your hypothesis
-- **Qualitative evidence (Module 2): the specific friction for your persona:** _(not filled in)_
-- **Quantitative evidence (Module 3): the metric or data point that confirms the pain, with the number:** _(not filled in)_
-- **Persona: role, goal and the friction you confirmed:** _(not filled in)_
-- **Problem you are solving: one sentence on the friction this initiative removes:** _(not filled in)_
-- **Strategic outcome: the behavior change you expect, and how it maps to retention, revenue or churn:** _(not filled in)_
-- **Primary success metric: the leading indicator that tells you the gap is closing:** _(not filled in)_
-- **Guardrail metric: the metric that must not drop:** _(not filled in)_
-- **Decision window: how much time or data before you scale, pivot or kill:** _(not filled in)_
-- **Your full hypothesis sentence: name the metric, the persona and the outcome:** _(not filled in)_
+- **Qualitative evidence (from M2) , quote the specific friction / moment of misery for your persona:** StreamLine’s growing catalog felt like a “warehouse” that made the viewers evenings worse, while a competitor’s two weekly picks gave them films they wanted to watch.
+- **Quantitative evidence (from M3) , name the metric or data point that confirms the pain; cite the number:** Content searched then played. Presently 34%
+- **Persona , role, goal, and the friction you confirmed in the reconciliation steps:** An individual customer who is seeking meaningful content to view on the platform, finds the library content too vast and overwhelming. Unable to locate something to watch in a timely manner, they give up and leave the platform.
+- **Problem you are solving , one sentence describing the specific friction this initiative removes:** Spotlight provides a curated experience for the viewer, enabling them to locate meaningful content with ease in a timely manner.
+- **Strategic outcome , what behaviour change do you expect, and how does it map to retention / revenue / churn?:** With an option for curated content, the viewers will be able to locate content faster and easier, reducing overwhelm while having a more enjoyable time watching content. Viewers who are now able to locate content they care about quickly and easily will stay longer in the platform reducing churn rates while increasing revenue.
+- **Primary success metric (initiative signal) , the leading indicator that tells you the gap is closing:** Higher levels of retention for a given cohort month over month.
+- **Guardrail metric (product signal) , the metric that must NOT drop; it protects your existing base:** Power Users’ average sessions per week remains at or above 4.8 during the Spotlight test.
+- **Decision window , how much time or data before you scale, pivot, or kill? minimum threshold to proceed?:** 6 months.
+- **Draft your full hypothesis sentence , one to three sentences; quote the metric, name the persona, name the outcome:** Based on viewers describing StreamLine’s catalog as a “warehouse” and only 34% of searches resulting in a play, I believe that reducing discovery friction with Spotlight for viewers seeking meaningful content will increase Month 1 cohort retention by at least 10 percentage points compared with a similar group not exposed to Spotlight. I will protect Power Users’ average sessions per week at or above 4.8 and make a go/no-go decision after six months.
