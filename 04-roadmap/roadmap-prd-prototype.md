@@ -23,7 +23,7 @@
 - **What I cut, and the “no” I’m protecting the scope from:** Watch party and offline downloading as they are not relevant to the current goals.
 - **Prototype/roadmap screenshot link (paste into your deliverables):** Done.
 
-
+<br><br><br>
 
 <img width="939" height="1253" alt="JamesM_SpotlightRoadmap_12302026" src="https://github.com/user-attachments/assets/f06828d6-a93a-44ab-889a-ae3e7cea8cb6" />
 
