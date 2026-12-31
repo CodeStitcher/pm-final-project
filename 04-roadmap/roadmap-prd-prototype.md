@@ -4,8 +4,6 @@
 > Do the lab in the **Module 4 · Lab 1 Guide** (linked from the Module 4 deck), then click **Copy as Markdown** and paste over this file, or click **Download .md** and upload the file here. Commit it either way.
 > It becomes the **Roadmap, PRD & Prototype** slide of your Module 6 final deck. (Your Module 4 · Lab 2 PRD sprint lands in `prd-and-prototype.md`.)
 
-# Roadmap, PRD & Prototype (Module 4)
-
 ## Your strategic anchors
 - **Persona (M2), who are you solving for?:** A former subscriber who wants thoughtful recommendations and has moved to a service that offers hand-picked films.
 - **Primary success metric (M3), your leading indicator:** Reduced / improved initial churn between months 0 - 1 for new monthly cohorts.
